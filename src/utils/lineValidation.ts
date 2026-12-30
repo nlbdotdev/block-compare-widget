@@ -1,4 +1,4 @@
-import { Point, StackBounds } from '../types/widget'
+import type { Point, StackBounds } from '../types/widget'
 
 export const isValidStartPoint = (
   point: Point,
